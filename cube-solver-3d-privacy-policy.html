@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Cube Solver 3D on Android">
+    <title>Privacy Policy - Cube Solver 3D</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --surface-color: #ffffff;
+            --surface-subtle: #f1f5f9;
+            --border-color: #e2e8f0;
+            --border-hover: #cbd5e1;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --accent-primary: #4f46e5;
+            --accent-hover: #4338ca;
+            --accent-light: #eef2ff;
+            --accent-border: #c7d2fe;
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.7;
+            padding: 24px 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 40px 32px;
+            margin-bottom: 28px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .badge-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            background-color: var(--accent-light);
+            color: var(--accent-primary);
+            font-size: 0.825rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            border: 1px solid var(--accent-border);
+        }
+
+        .badge-platform {
+            background-color: #ecfdf5;
+            color: #059669;
+            border-color: #a7f3d0;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            letter-spacing: -0.025em;
+            line-height: 1.25;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .meta-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .meta-info span strong {
+            color: var(--text-primary);
+        }
+
+        /* Navigation / TOC */
+        nav.toc-box {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 24px 28px;
+            margin-bottom: 28px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        nav.toc-box h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toc-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 8px 16px;
+        }
+
+        .toc-list li a {
+            color: var(--accent-primary);
+            text-decoration: none;
+            font-size: 0.925rem;
+            font-weight: 500;
+            display: inline-block;
+            padding: 4px 0;
+            transition: color 0.15s ease, transform 0.15s ease;
+        }
+
+        .toc-list li a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+            transform: translateX(2px);
+        }
+
+        /* Main Content & Sections */
+        main {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 40px 36px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        section {
+            margin-bottom: 36px;
+            scroll-margin-top: 24px;
+        }
+
+        section:last-of-type {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.015em;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--surface-subtle);
+        }
+
+        h3 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 14px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            margin: 12px 0 16px 20px;
+            color: var(--text-secondary);
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--accent-primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        .notice-card {
+            background-color: var(--surface-subtle);
+            border-left: 4px solid var(--accent-primary);
+            padding: 16px 20px;
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            margin: 16px 0;
+            font-size: 0.95rem;
+        }
+
+        .service-card {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 18px 20px;
+            margin-top: 14px;
+        }
+
+        .service-card h4 {
+            font-size: 1.05rem;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 32px;
+            padding: 28px 20px;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+
+        footer a {
+            color: var(--text-secondary);
+        }
+
+        footer a:hover {
+            color: var(--accent-primary);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 640px) {
+            body {
+                padding: 16px 12px;
+            }
+
+            header {
+                padding: 24px 20px;
+            }
+
+            h1 {
+                font-size: 1.75rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            main {
+                padding: 24px 20px;
+            }
+
+            h2 {
+                font-size: 1.25rem;
+            }
+
+            nav.toc-box {
+                padding: 18px 20px;
+            }
+
+            .toc-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="badge-wrapper">
+                <span class="badge">Cube Solver 3D</span>
+                <span class="badge badge-platform">Android</span>
+            </div>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">How Cube Solver 3D handles camera access, local app data, and third-party services.</p>
+            <div class="meta-info">
+                <span><strong>Effective Date:</strong> November 27, 2026</span>
+                <span><strong>App:</strong> Cube Solver 3D (<code>com.obito.cube</code>)</span>
+                <span><strong>Developer:</strong> HungTk</span>
+                <span><strong>Contact:</strong> <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a></span>
+            </div>
+        </header>
+
+        <nav class="toc-box" aria-label="Table of Contents">
+            <h2>Table of Contents</h2>
+            <ul class="toc-list">
+                <li><a href="#scope">1. Scope</a></li>
+                <li><a href="#camera">2. Camera and Cube Scanning</a></li>
+                <li><a href="#local-data">3. Data Stored on Your Device</a></li>
+                <li><a href="#analytics">4. Analytics and Technical Data</a></li>
+                <li><a href="#sharing">5. Sharing and Third Parties</a></li>
+                <li><a href="#retention">6. Retention and Security</a></li>
+                <li><a href="#choices">7. Your Choices and Rights</a></li>
+                <li><a href="#children">8. Children's Privacy</a></li>
+                <li><a href="#updates">9. Policy Changes</a></li>
+                <li><a href="#contact">10. Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section id="scope">
+                <h2>1. Scope</h2>
+                <p>This policy applies to <strong>Cube Solver 3D</strong>, the Android cube-solving app with package name <code>com.obito.cube</code>. It explains the information handled when you scan cube faces, use the solver, keep timer records, or contact us. You can use the app without creating an account or providing your name, phone number, or email address.</p>
+                <p>The app does not display third-party ads or use an advertising network in the version described here.</p>
+            </section>
+
+            <section id="camera">
+                <h2>2. Camera and Cube Scanning</h2>
+                <p>If you choose to scan a cube, the app requests Android's <strong>Camera</strong> permission and reads live camera frames to identify sticker colors. Image processing and color classification run on your device. The app uses the resulting colors to build a cube state for the solver.</p>
+                <p>We do not upload camera frames, photos, or videos to our servers. The scan does not record audio. Camera permission is optional: you can enter colors manually and can revoke permission at any time in Android Settings.</p>
+            </section>
+
+            <section id="local-data">
+                <h2>3. Data Stored on Your Device</h2>
+                <p>The app saves your selected language, introduction status, cube color theme, playback speed, sound setting, and timer solve records (such as solve time, scramble, and cube size) in Android app preferences. These values support the app's features and remain on your device during normal use. We do not run a user-account database for them.</p>
+                <p>Android backup is enabled for the app. Depending on your device and Google backup settings, Android may back up app preferences to your Google account and restore them on another device. Google's handling of backup data is described in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. You can manage backups in your device settings.</p>
+            </section>
+
+            <section id="analytics">
+                <h2>4. Analytics and Technical Data</h2>
+                <p>The Android project includes the <strong>Google Firebase Analytics</strong> software library. The current app build has no Firebase project configuration file, so it is not connected to a developer Firebase Analytics property and we do not receive Firebase Analytics reports from this build. The library adds network and advertising-identifier permissions to the packaged Android manifest. If we connect Firebase Analytics in a future release, we will update this policy and the Google Play Data safety declaration to describe the data actually collected before distributing that release.</p>
+                <p>Google Play and Android may separately process technical information such as device details and crash or installation diagnostics as part of platform services. Those platform services are governed by Google's own privacy terms. We do not integrate Firebase Crashlytics or an advertising SDK in this version.</p>
+            </section>
+
+            <section id="sharing">
+                <h2>5. Sharing and Third Parties</h2>
+                <p>We do not sell your personal data. The app does not send cube scans or timer records to other users, advertisers, or our servers. The relevant third-party category is <strong>platform and infrastructure providers</strong>, primarily Google for Android, Google Play, optional Android backup, and the bundled Firebase library. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase privacy information</a>.</p>
+                <p>If you email us for support, your email provider and ours process the message as needed to deliver it. We use the address, message, and any attachments you choose to send only to respond to your request. We may disclose information if legally required.</p>
+            </section>
+
+            <section id="retention">
+                <h2>6. Retention and Security</h2>
+                <p>Local preferences and timer records stay on your device until you clear the app's storage or uninstall it, subject to any Android backup you have enabled. We do not keep server copies of your scans or solve history. Support emails are kept only as long as reasonably needed to handle the request or meet legal obligations. Google controls retention for its own platform and backup services.</p>
+                <p>Local data is protected by Android's app storage controls. Communications with third-party services, if any, use their security practices. No storage or transmission method can be guaranteed completely secure.</p>
+            </section>
+
+            <section id="choices">
+                <h2>7. Your Choices and Rights</h2>
+                <ul>
+                    <li><strong>Camera:</strong> Deny or revoke Camera permission in Android Settings; use manual color entry instead.</li>
+                    <li><strong>Local records and settings:</strong> Clear the app's storage or uninstall it to remove the device copy. Review Android backup settings for backed-up copies.</li>
+                    <li><strong>Support emails:</strong> Contact us to request access to or deletion of information you sent directly to us, subject to applicable law.</li>
+                </ul>
+                <p>For other applicable privacy requests, email <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a>. We will review and respond according to applicable law. For data managed by Google, use Google's privacy controls.</p>
+            </section>
+
+            <section id="children">
+                <h2>8. Children's Privacy</h2>
+                <p>Cube Solver 3D is intended for a general audience and is not specifically directed to children. We do not request account registration or knowingly collect children's personal information through our own servers. If you believe a child has sent us personal information by email, contact us so we can review and delete it as appropriate.</p>
+            </section>
+
+            <section id="updates">
+                <h2>9. Policy Changes</h2>
+                <p>We may update this policy when app features or data practices change. The latest version will appear on this page with a revised effective date.</p>
+            </section>
+
+            <section id="contact">
+                <h2>10. Contact</h2>
+                <div class="notice-card">
+                    <p><strong>App:</strong> Cube Solver 3D</p>
+                    <p><strong>Package:</strong> <code>com.obito.cube</code></p>
+                    <p><strong>Developer:</strong> HungTk</p>
+                    <p><strong>Email:</strong> <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a></p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p><strong>Cube Solver 3D</strong> &bull; Android App</p>
+            <p>Contact: <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a></p>
+            <p>Effective Date: November 27, 2026 &bull; Published via GitHub Pages</p>
+        </footer>
+    </div>
+</body>
+</html>
