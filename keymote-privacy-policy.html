@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for KeyMote - Bluetooth Keyboard, Trackpad & Remote Control">
+    <title>Privacy Policy - KeyMote</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --surface-color: #ffffff;
+            --surface-subtle: #f1f5f9;
+            --border-color: #e2e8f0;
+            --border-hover: #cbd5e1;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --accent-primary: #4f46e5;
+            --accent-hover: #4338ca;
+            --accent-light: #eef2ff;
+            --accent-border: #c7d2fe;
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.7;
+            padding: 24px 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 40px 32px;
+            margin-bottom: 28px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .badge-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            background-color: var(--accent-light);
+            color: var(--accent-primary);
+            font-size: 0.825rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            border: 1px solid var(--accent-border);
+        }
+
+        .badge-platform {
+            background-color: #ecfdf5;
+            color: #059669;
+            border-color: #a7f3d0;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            letter-spacing: -0.025em;
+            line-height: 1.25;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .meta-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .meta-info span strong {
+            color: var(--text-primary);
+        }
+
+        .meta-info code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            background-color: var(--surface-subtle);
+            padding: 2px 6px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+            color: var(--accent-primary);
+            font-size: 0.85rem;
+        }
+
+        /* Navigation / TOC */
+        nav.toc-box {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 24px 28px;
+            margin-bottom: 28px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        nav.toc-box h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .toc-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 8px 16px;
+        }
+
+        .toc-list li a {
+            color: var(--accent-primary);
+            text-decoration: none;
+            font-size: 0.925rem;
+            font-weight: 500;
+            display: inline-block;
+            padding: 4px 0;
+            transition: color 0.15s ease, transform 0.15s ease;
+        }
+
+        .toc-list li a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+            transform: translateX(2px);
+        }
+
+        /* Main Content & Sections */
+        main {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 40px 36px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        section {
+            margin-bottom: 36px;
+            scroll-margin-top: 24px;
+        }
+
+        section:last-of-type {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.015em;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--surface-subtle);
+        }
+
+        h3 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 14px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul, ol {
+            margin: 12px 0 16px 20px;
+            color: var(--text-secondary);
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        code {
+            background-color: var(--surface-subtle);
+            color: var(--accent-primary);
+            padding: 2px 6px;
+            border-radius: var(--radius-sm);
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.875rem;
+            border: 1px solid var(--border-color);
+        }
+
+        a {
+            color: var(--accent-primary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.15s ease;
+        }
+
+        a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        .notice-card {
+            background-color: var(--surface-subtle);
+            border-left: 4px solid var(--accent-primary);
+            padding: 16px 20px;
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            margin: 16px 0;
+            font-size: 0.95rem;
+        }
+
+        .service-card {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 18px 20px;
+            margin-top: 14px;
+        }
+
+        .service-card h4 {
+            font-size: 1.05rem;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        /* Permission Cards */
+        .perm-box {
+            background-color: var(--surface-subtle);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+
+        .perm-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .perm-name {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.925rem;
+            color: var(--accent-primary);
+            font-weight: 700;
+        }
+
+        .perm-tag {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 3px 10px;
+            border-radius: 9999px;
+            background-color: var(--accent-light);
+            color: var(--accent-primary);
+            border: 1px solid var(--accent-border);
+        }
+
+        .perm-desc {
+            font-size: 0.925rem;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+        }
+
+        .perm-guarantee {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            border-top: 1px dashed var(--border-color);
+            padding-top: 8px;
+        }
+
+        /* Tables */
+        .table-responsive {
+            overflow-x: auto;
+            margin: 16px 0 20px 0;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.9rem;
+        }
+
+        th {
+            background-color: var(--surface-subtle);
+            color: var(--text-primary);
+            font-weight: 700;
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        td {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-secondary);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover td {
+            background-color: #f8fafc;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 32px;
+            padding: 28px 20px;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+
+        footer a {
+            color: var(--text-secondary);
+        }
+
+        footer a:hover {
+            color: var(--accent-primary);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 640px) {
+            body {
+                padding: 16px 12px;
+            }
+
+            header {
+                padding: 24px 20px;
+            }
+
+            h1 {
+                font-size: 1.75rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            main {
+                padding: 24px 20px;
+            }
+
+            h2 {
+                font-size: 1.25rem;
+            }
+
+            nav.toc-box {
+                padding: 18px 20px;
+            }
+
+            .toc-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <div class="badge-wrapper">
+                <span class="badge">KeyMote</span>
+                <span class="badge badge-platform">Android</span>
+            </div>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">
+                This Privacy Policy explains how information is handled, how Bluetooth and device permissions are used, and how analytics and local storage operate in <strong>KeyMote</strong> on Android devices.
+            </p>
+            <div class="meta-info">
+                <span><strong>Effective Date:</strong> December 4, 2026</span>
+                <span><strong>App Name:</strong> KeyMote</span>
+                <span><strong>Package ID:</strong> <code>com.obito.bluetoothmouse</code></span>
+                <span><strong>Developer:</strong> HungTk</span>
+                <span><strong>Contact:</strong> <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a></span>
+            </div>
+        </header>
+
+        <!-- Table of Contents -->
+        <nav class="toc-box" aria-label="Table of Contents">
+            <h2>Table of Contents</h2>
+            <ul class="toc-list">
+                <li><a href="#introduction">1. Introduction</a></li>
+                <li><a href="#information-we-collect">2. Information We Collect</a></li>
+                <li><a href="#analytics-and-diagnostics">3. Analytics &amp; Diagnostics</a></li>
+                <li><a href="#android-permissions">4. Android Permissions &amp; Justifications</a></li>
+                <li><a href="#how-we-use-information">5. How We Use Information</a></li>
+                <li><a href="#third-party-services">6. Third-Party Services</a></li>
+                <li><a href="#local-storage-retention">7. Local Storage &amp; Data Retention</a></li>
+                <li><a href="#childrens-privacy">8. Children's Privacy</a></li>
+                <li><a href="#your-privacy-rights">9. Your Privacy Rights</a></li>
+                <li><a href="#international-transfers">10. International Transfers</a></li>
+                <li><a href="#changes-to-policy">11. Changes to This Policy</a></li>
+                <li><a href="#contact-us">12. Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Section 1 -->
+            <section id="introduction">
+                <h2>1. Introduction</h2>
+                <p>
+                    Welcome to <strong>KeyMote</strong> ("the Application", "the App", "we", "our", or "us"). We are committed to protecting your privacy and providing clear transparency about how information relating to your use of the Application is handled.
+                </p>
+                <p>
+                    This Privacy Policy applies to the <strong>KeyMote</strong> mobile application (Package ID: <code>com.obito.bluetoothmouse</code>) distributed via the Google Play Store for Android. KeyMote turns your Android device into a wireless Bluetooth HID keyboard, trackpad, air-mouse, media controller, presentation remote, and gamepad without requiring any external companion server software.
+                </p>
+                <p>
+                    By downloading, installing, or using KeyMote, you acknowledge that you have read and understood the practices described in this Privacy Policy. If you have questions or concerns, you can contact us anytime at <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a>.
+                </p>
+            </section>
+
+            <!-- Section 2 -->
+            <section id="information-we-collect">
+                <h2>2. Information We Collect</h2>
+                <p>
+                    We design KeyMote to operate directly over local Bluetooth HID connections without collecting unnecessary personal information. The Application does not require account creation, login credentials, or personal contact details.
+                </p>
+
+                <h3>A. Information Provided Directly by You</h3>
+                <p>
+                    You are not required to provide personal information to use the Application. However, if you choose to contact us for customer support or feedback via email, we will receive:
+                </p>
+                <ul>
+                    <li>Your email address.</li>
+                    <li>The contents of your message and any diagnostic details you choose to share.</li>
+                </ul>
+                <p>
+                    This information is used solely to respond to your inquiries and troubleshoot technical issues.
+                </p>
+
+                <h3>B. Information Processed Locally on Your Device</h3>
+                <p>
+                    To provide wireless input control, all Bluetooth HID interactions are processed <strong>strictly locally</strong> between your phone and your paired host device:
+                </p>
+                <ul>
+                    <li><strong>Touchpad, Keyboard &amp; Shortcut Input:</strong> Gestures, keystrokes, clipboard text you explicitly choose to send, media controls, and gamepad inputs are transmitted directly to your paired Bluetooth host device. <em>KeyMote never logs, records, or uploads keystrokes or clipboard contents to external servers.</em></li>
+                    <li><strong>Motion Sensor Data (Air-Mouse):</strong> Gyroscope and accelerometer readings are processed in real time in volatile memory solely to translate device tilt into cursor movement.</li>
+                    <li><strong>Bluetooth Device Metadata:</strong> Paired device names and hardware addresses provided by Android's Bluetooth API are displayed locally so you can select and connect to your target host.</li>
+                </ul>
+
+                <h3>C. Information Collected Automatically by Third-Party SDKs</h3>
+                <p>
+                    When you access the Application on an Android device, certain technical and usage telemetry may be collected automatically by integrated Google/Firebase SDKs:
+                </p>
+                <ul>
+                    <li><strong>App &amp; Device Telemetry:</strong> App instance identifiers, device model, manufacturer, OS version, system language, and basic session events.</li>
+                    <li><strong>Coarse Location Data:</strong> Approximate, country- or city-level location derived from IP addresses (precise GPS location is <em>not</em> collected or transmitted).</li>
+                </ul>
+            </section>
+
+            <!-- Section 3 -->
+            <section id="analytics-and-diagnostics">
+                <h2>3. Analytics &amp; Diagnostics</h2>
+                <p>
+                    We integrate <strong>Firebase Analytics</strong> to understand overall app stability, session health, and device compatibility across Android versions and Bluetooth hardware stacks.
+                </p>
+                <p>This service helps us:</p>
+                <ul>
+                    <li>Monitor aggregate app usage and compatibility across Android OS versions and manufacturers.</li>
+                    <li>Identify potential performance issues and improve connection reliability.</li>
+                </ul>
+                <p>
+                    All analytics data is processed in an aggregated or pseudonymized form and never includes your keystrokes, paired device history, or personal files.
+                </p>
+            </section>
+
+            <!-- Section 4 -->
+            <section id="android-permissions">
+                <h2>4. Android Permissions &amp; Justifications</h2>
+                <p>
+                    In compliance with the <strong>Google Play Permissions Policy</strong>, the following section discloses every runtime and system permission requested by KeyMote:
+                </p>
+
+                <!-- BLUETOOTH_CONNECT / SCAN / ADVERTISE -->
+                <div class="perm-box">
+                    <div class="perm-header">
+                        <span class="perm-name">BLUETOOTH_CONNECT / BLUETOOTH_SCAN / BLUETOOTH_ADVERTISE</span>
+                        <span class="perm-tag">Bluetooth HID (Android 12+)</span>
+                    </div>
+                    <div class="perm-desc">
+                        <strong>Why it is needed:</strong> Core functionality of KeyMote. Allows the Application to list paired Bluetooth hosts, register as a Bluetooth Human Interface Device (HID) keyboard/mouse/gamepad, make the device discoverable when pairing, and maintain an active HID connection.
+                    </div>
+                    <div class="perm-guarantee">
+                        🛡️ <strong>Safety Guarantee:</strong> Bluetooth data travels exclusively over encrypted local Bluetooth links between your phone and your paired host device. No Bluetooth device lists or keystrokes are sent to external servers.
+                    </div>
+                </div>
+
+                <!-- Legacy Bluetooth & Location (Android 9-11) -->
+                <div class="perm-box">
+                    <div class="perm-header">
+                        <span class="perm-name">BLUETOOTH / BLUETOOTH_ADMIN / ACCESS_FINE_LOCATION</span>
+                        <span class="perm-tag">Legacy Bluetooth (Android 9–11)</span>
+                    </div>
+                    <div class="perm-desc">
+                        <strong>Why it is needed:</strong> Strictly capped to Android 11 and below (<code>maxSdkVersion="30"</code>). Android 9–11 required location permission at the OS level before apps could perform Bluetooth discovery or access Bluetooth adapters.
+                    </div>
+                    <div class="perm-guarantee">
+                        🛡️ <strong>Safety Guarantee:</strong> KeyMote <strong>never</strong> accesses, reads, stores, or transmits your GPS or physical location. This permission is not requested on Android 12 or newer.
+                    </div>
+                </div>
+
+                <!-- Foreground Service & Notifications -->
+                <div class="perm-box">
+                    <div class="perm-header">
+                        <span class="perm-name">FOREGROUND_SERVICE_CONNECTED_DEVICE / POST_NOTIFICATIONS</span>
+                        <span class="perm-tag">Active Connection Service</span>
+                    </div>
+                    <div class="perm-desc">
+                        <strong>Why it is needed:</strong> Keeps the Bluetooth HID connection alive reliably while you switch apps or lock the screen, and displays a persistent status notification showing the connected host.
+                    </div>
+                    <div class="perm-guarantee">
+                        🛡️ <strong>Safety Guarantee:</strong> Notifications are strictly operational status indicators for your active Bluetooth connection. We do not send marketing spam or promotional push notifications.
+                    </div>
+                </div>
+
+                <!-- VIBRATE & WAKE_LOCK -->
+                <div class="perm-box">
+                    <div class="perm-header">
+                        <span class="perm-name">android.permission.VIBRATE &amp; WAKE_LOCK</span>
+                        <span class="perm-tag">Haptics &amp; Session Stability</span>
+                    </div>
+                    <div class="perm-desc">
+                        <strong>Why it is needed:</strong> Provides subtle tactile feedback on button presses and prevents the Bluetooth HID session from dropping during active Presentation or Mouse Jiggler modes.
+                    </div>
+                </div>
+
+                <h3>Permissions Summary Table</h3>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Permission</th>
+                                <th>Type</th>
+                                <th>Purpose &amp; Justification</th>
+                                <th>Data Transmission</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>BLUETOOTH_CONNECT</code> / <code>SCAN</code> / <code>ADVERTISE</code></td>
+                                <td>Runtime (API 31+)</td>
+                                <td>Pair, connect, and send HID keyboard/mouse/gamepad reports</td>
+                                <td><strong>Local Bluetooth link only</strong></td>
+                            </tr>
+                            <tr>
+                                <td><code>ACCESS_FINE_LOCATION</code></td>
+                                <td>Runtime (API &le; 30)</td>
+                                <td>OS requirement for Bluetooth discovery on Android 9–11</td>
+                                <td><strong>Zero transmission</strong> (Location unused)</td>
+                            </tr>
+                            <tr>
+                                <td><code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code> / <code>POST_NOTIFICATIONS</code></td>
+                                <td>Service / Runtime (API 33+)</td>
+                                <td>Keep Bluetooth HID connection active &amp; show status notification</td>
+                                <td><strong>Zero transmission</strong> (Local only)</td>
+                            </tr>
+                            <tr>
+                                <td><code>VIBRATE</code> / <code>WAKE_LOCK</code></td>
+                                <td>Normal</td>
+                                <td>Haptic feedback &amp; keep active remote/jiggler session alive</td>
+                                <td><strong>Zero transmission</strong> (Local only)</td>
+                            </tr>
+                            <tr>
+                                <td><code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code></td>
+                                <td>Normal</td>
+                                <td>Anonymized Firebase Analytics telemetry</td>
+                                <td>TLS-encrypted SDK telemetry</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Section 5 -->
+            <section id="how-we-use-information">
+                <h2>5. How We Use Information</h2>
+                <p>Information processed in connection with KeyMote is used for the following legitimate operational and legal purposes:</p>
+                <ul>
+                    <li><strong>Service Delivery:</strong> To establish local Bluetooth HID connections and translate touchpad, keyboard, sensor, media, presentation, and gamepad actions to your paired host device.</li>
+                    <li><strong>Application Health:</strong> To monitor aggregate usage and improve compatibility across Android devices via Firebase Analytics.</li>
+                    <li><strong>User Support:</strong> To respond to customer inquiries, bug reports, and feedback submitted via email.</li>
+                    <li><strong>Legal &amp; Policy Compliance:</strong> To comply with applicable legal requirements and Google Play developer policies.</li>
+                </ul>
+            </section>
+
+            <!-- Section 6 -->
+            <section id="third-party-services">
+                <h2>6. Third-Party Services</h2>
+                <p>
+                    KeyMote uses trusted Google services that manage data in accordance with their respective privacy policies:
+                </p>
+                <div class="service-card">
+                    <h4>Google Play Services</h4>
+                    <p>Provides core Android runtime infrastructure and platform APIs.</p>
+                    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy (https://policies.google.com/privacy)</a></p>
+                </div>
+                <div class="service-card">
+                    <h4>Firebase Analytics</h4>
+                    <p>Collects aggregated, pseudonymized app usage and compatibility metrics.</p>
+                    <p><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy Information (https://firebase.google.com/support/privacy)</a></p>
+                </div>
+            </section>
+
+            <!-- Section 7 -->
+            <section id="local-storage-retention">
+                <h2>7. Local Storage &amp; Data Retention</h2>
+                <h3>Local Storage (Jetpack DataStore)</h3>
+                <p>
+                    KeyMote uses Android's private <code>DataStore Preferences</code> to store your app configuration locally on your device. This includes:
+                </p>
+                <ul>
+                    <li>Selected display language and theme preference (System, Light, or Dark).</li>
+                    <li>Touchpad and Air-Mouse sensitivity settings.</li>
+                    <li>Selected Bluetooth HID keyboard layout and target host OS profile.</li>
+                    <li>First-launch onboarding completion state.</li>
+                </ul>
+                <p>
+                    All preferences remain strictly in the Application's protected internal storage. If you clear app data in Android Settings or uninstall KeyMote, all locally stored preferences are permanently deleted.
+                </p>
+
+                <h3>Data Retention &amp; Security</h3>
+                <p>
+                    Because all Bluetooth HID input and sensor processing run locally on your device, the developer does not retain any keystrokes, clipboard text, or paired device history on external servers. Firebase Analytics telemetry is retained by Google LLC according to standard Firebase retention schedules.
+                </p>
+                <p>
+                    All network communication conducted by integrated SDKs uses standard Transport Layer Security (TLS/HTTPS) encryption.
+                </p>
+            </section>
+
+            <!-- Section 8 -->
+            <section id="childrens-privacy">
+                <h2>8. Children's Privacy</h2>
+                <p>
+                    KeyMote is a general utility designed for a general audience and is <strong>not directed at children under the age of 13</strong> (or under 16 in certain European jurisdictions).
+                </p>
+                <p>
+                    We do not knowingly collect, request, or solicit personal information from children under 13 years of age. If you believe a child has provided personal information to third-party SDKs through our App without parental consent, please contact us at <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a>, and we will take appropriate measures to coordinate with third-party providers for data deletion.
+                </p>
+            </section>
+
+            <!-- Section 9 -->
+            <section id="your-privacy-rights">
+                <h2>9. Your Privacy Rights</h2>
+                <p>
+                    Depending on your country or state of residence, you may have specific privacy rights under laws such as the General Data Protection Regulation (GDPR / UK GDPR) or the California Consumer Privacy Act / California Privacy Rights Act (CCPA / CPRA), including the right to transparency and the right to request deletion or opt out of analytics telemetry via system privacy controls or by contacting us directly.
+                </p>
+            </section>
+
+            <!-- Section 10 -->
+            <section id="international-transfers">
+                <h2>10. International Transfers</h2>
+                <p>
+                    Third-party service providers utilized by the Application (including Google LLC) operate cloud infrastructure and servers located across the globe, including in the United States and other countries outside of your residence.
+                </p>
+                <p>
+                    When data is transferred across international borders, these service providers utilize legally approved data transfer mechanisms, such as Standard Contractual Clauses (SCCs) and adherence to recognized data privacy frameworks, ensuring an adequate level of data protection in compliance with international standards.
+                </p>
+            </section>
+
+            <!-- Section 11 -->
+            <section id="changes-to-policy">
+                <h2>11. Changes to This Privacy Policy</h2>
+                <p>
+                    We may update this Privacy Policy from time to time to reflect modifications in application features, SDK updates, changes in applicable laws, or adjustments to our operational practices.
+                </p>
+                <p>
+                    Any updates will be published directly on this page with an updated "Effective Date" at the top and bottom of the policy. We encourage you to review this page periodically to stay informed about how we safeguard your privacy.
+                </p>
+            </section>
+
+            <!-- Section 12 -->
+            <section id="contact-us">
+                <h2>12. Contact Us</h2>
+                <p>
+                    If you have any questions, feedback, or requests regarding this Privacy Policy or the data handling practices of <strong>KeyMote</strong>, please reach out to:
+                </p>
+                <div class="notice-card">
+                    <p><strong>App:</strong> KeyMote</p>
+                    <p><strong>Package ID:</strong> <code>com.obito.bluetoothmouse</code></p>
+                    <p><strong>Platform:</strong> Android (Google Play)</p>
+                    <p><strong>Developer:</strong> HungTk</p>
+                    <p><strong>Contact Email:</strong> <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a></p>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p><strong>KeyMote</strong> &bull; Bluetooth Remote Control for Android</p>
+            <p>Contact: <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a></p>
+            <p>Effective Date: December 4, 2026 &bull; Published via GitHub Pages</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
