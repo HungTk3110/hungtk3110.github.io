@@ -3,67 +3,611 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy</title>
+    <meta name="description" content="Privacy Policy for Learn Piano: Real Keyboard 88 - Android Music Application by Obito Studio">
+    <title>Privacy Policy - Learn Piano: Real Keyboard 88</title>
     <style>
+        :root {
+            --bg-color: #f8fafc;
+            --surface-color: #ffffff;
+            --surface-subtle: #f1f5f9;
+            --border-color: #e2e8f0;
+            --border-hover: #cbd5e1;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --accent-primary: #4f46e5;
+            --accent-hover: #4338ca;
+            --accent-light: #eef2ff;
+            --accent-border: #c7d2fe;
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
         body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.7;
+            padding: 24px 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 860px;
             margin: 0 auto;
-            max-width: 800px;
-            padding: 20px;
-            color: #333;
         }
-        h1, h2 {
-            color: #222;
+
+        /* Header */
+        header {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 40px 32px;
+            margin-bottom: 28px;
+            box-shadow: var(--shadow-sm);
         }
+
+        .badge-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            background-color: var(--accent-light);
+            color: var(--accent-primary);
+            font-size: 0.825rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            border: 1px solid var(--accent-border);
+        }
+
+        .badge-platform {
+            background-color: #ecfdf5;
+            color: #059669;
+            border-color: #a7f3d0;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            letter-spacing: -0.025em;
+            line-height: 1.25;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .meta-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .meta-info span strong {
+            color: var(--text-primary);
+        }
+
+        .meta-info code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            background-color: var(--surface-subtle);
+            padding: 2px 6px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+            color: var(--accent-primary);
+            font-size: 0.85rem;
+        }
+
+        /* Navigation / TOC */
+        nav.toc-box {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 24px 28px;
+            margin-bottom: 28px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        nav.toc-box h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .toc-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 8px 16px;
+        }
+
+        .toc-list li a {
+            color: var(--accent-primary);
+            text-decoration: none;
+            font-size: 0.925rem;
+            font-weight: 500;
+            display: inline-block;
+            padding: 4px 0;
+            transition: color 0.15s ease, transform 0.15s ease;
+        }
+
+        .toc-list li a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+            transform: translateX(2px);
+        }
+
+        /* Main Content & Sections */
+        main {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 40px 36px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        section {
+            margin-bottom: 36px;
+            scroll-margin-top: 24px;
+        }
+
+        section:last-of-type {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.015em;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--surface-subtle);
+        }
+
+        h3 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 14px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul, ol {
+            margin: 12px 0 16px 20px;
+            color: var(--text-secondary);
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        code {
+            background-color: var(--surface-subtle);
+            color: var(--accent-primary);
+            padding: 2px 6px;
+            border-radius: var(--radius-sm);
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.875rem;
+            border: 1px solid var(--border-color);
+        }
+
         a {
-            color: #0066cc;
+            color: var(--accent-primary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.15s ease;
+        }
+
+        a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        .notice-card {
+            background-color: var(--surface-subtle);
+            border-left: 4px solid var(--accent-primary);
+            padding: 16px 20px;
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            margin: 16px 0;
+            font-size: 0.95rem;
+        }
+
+        .service-card {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 18px 20px;
+            margin-top: 14px;
+        }
+
+        .service-card h4 {
+            font-size: 1.05rem;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        /* Permission Cards */
+        .perm-box {
+            background-color: var(--surface-subtle);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+
+        .perm-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .perm-name {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.925rem;
+            color: var(--accent-primary);
+            font-weight: 700;
+        }
+
+        .perm-tag {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 3px 10px;
+            border-radius: 9999px;
+            background-color: var(--accent-light);
+            color: var(--accent-primary);
+            border: 1px solid var(--accent-border);
+        }
+
+        .perm-desc {
+            font-size: 0.925rem;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+        }
+
+        .perm-guarantee {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            border-top: 1px dashed var(--border-color);
+            padding-top: 8px;
+        }
+
+        /* Steps */
+        .steps-list {
+            list-style: none;
+            counter-reset: step-counter;
+            padding-left: 0;
+            margin-left: 0;
+        }
+
+        .steps-list li {
+            position: relative;
+            padding-left: 36px;
+            margin-bottom: 14px;
+        }
+
+        .steps-list li::before {
+            counter-increment: step-counter;
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 2px;
+            width: 24px;
+            height: 24px;
+            background-color: var(--accent-light);
+            color: var(--accent-primary);
+            border: 1px solid var(--accent-border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 32px;
+            padding: 28px 20px;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+
+        footer a {
+            color: var(--text-secondary);
+        }
+
+        footer a:hover {
+            color: var(--accent-primary);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 640px) {
+            body {
+                padding: 16px 12px;
+            }
+            header {
+                padding: 28px 20px;
+            }
+            h1 {
+                font-size: 1.75rem;
+            }
+            main {
+                padding: 28px 20px;
+            }
+            nav.toc-box {
+                padding: 20px;
+            }
         }
     </style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
 
-    <p><strong>Grand Peak Studio</strong> built the <strong>Free Lean Piano</strong> app as a Free app. This SERVICE is provided by <strong>Grand Peak Studio</strong> at no cost and is intended for use as is.</p>
+    <div class="container">
 
-    <p>This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.</p>
+        <!-- Header -->
+        <header>
+            <div class="badge-wrapper">
+                <span class="badge">Privacy Policy</span>
+                <span class="badge badge-platform">Android Application</span>
+            </div>
+            <h1>Learn Piano: Real Keyboard 88</h1>
+            <p class="subtitle">
+                How we respect your privacy, handle local audio &amp; recordings, and work with trusted third-party services.
+            </p>
+            <div class="meta-info">
+                <span><strong>Package:</strong> <code>com.hungtk.pinano</code></span>
+                <span><strong>Developer:</strong> Obito Studio</span>
+                <span><strong>Contact:</strong> <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a></span>
+                <span><strong>Effective Date:</strong> December 7, 2026</span>
+            </div>
+        </header>
 
-    <p>If you choose to use our Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.</p>
+        <!-- Table of Contents -->
+        <nav class="toc-box" aria-label="Table of Contents">
+            <h2>Table of Contents</h2>
+            <ul class="toc-list">
+                <li><a href="#introduction">1. Introduction</a></li>
+                <li><a href="#information-collection">2. Information Collection &amp; Local Data</a></li>
+                <li><a href="#third-party-services">3. Third-Party Services &amp; SDKs</a></li>
+                <li><a href="#app-permissions">4. App Permissions</a></li>
+                <li><a href="#log-data-security">5. Log Data &amp; Security</a></li>
+                <li><a href="#childrens-privacy">6. Children's Privacy</a></li>
+                <li><a href="#your-privacy-rights">7. Your Privacy Rights</a></li>
+                <li><a href="#changes-to-policy">8. Changes to This Policy</a></li>
+                <li><a href="#contact-us">9. Contact Us</a></li>
+            </ul>
+        </nav>
 
-    <h2>Information Collection and Use</h2>
+        <!-- Main Content -->
+        <main>
+            <!-- Section 1 -->
+            <section id="introduction">
+                <h2>1. Introduction</h2>
+                <p>
+                    <strong>Obito Studio</strong> built the <strong>Learn Piano: Real Keyboard 88</strong> app as a Free / Freemium application with optional in-app subscriptions (Piano VIP). This SERVICE is provided by <strong>Obito Studio</strong> and is intended for use as is.
+                </p>
+                <p>
+                    This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decides to use our Service.
+                </p>
+                <div class="notice-card">
+                    By downloading, installing, or using <strong>Learn Piano: Real Keyboard 88</strong>, you agree to the collection and use of information in relation to this policy. We do not sell your personal information or upload your personal piano recordings to any external server.
+                </div>
+            </section>
 
-    <p>For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information. The information that we request will be retained on your device and is not collected by us in any way.</p>
+            <!-- Section 2 -->
+            <section id="information-collection">
+                <h2>2. Information Collection &amp; Local Data</h2>
+                <p>
+                    <strong>Learn Piano: Real Keyboard 88</strong> does not require account registration, login, or personal profile creation. All your musical creations and app preferences are stored <strong>locally on your device</strong>:
+                </p>
+                <ul>
+                    <li><strong>App Preferences:</strong> Selected language, keyboard theme, key label mode, sound instrument, and audio settings.</li>
+                    <li><strong>Recordings &amp; Favorites:</strong> Piano performances you record (MP3/MIDI) and your favorite or imported songs are stored strictly in local device storage and never uploaded to our servers.</li>
+                </ul>
+            </section>
 
-    <p>The app does use third-party services that may collect information used to identify you.<br>
-    Link to the privacy policy of third-party service providers used by the app:</p>
-    <ul>
-        <li><a href="https://policies.google.com/privacy">Google Play Services</a></li>
-    </ul>
+            <!-- Section 3 -->
+            <section id="third-party-services">
+                <h2>3. Third-Party Services &amp; SDKs</h2>
+                <p>
+                    The app uses trusted third-party services that may collect technical identifiers (such as your Android Advertising ID, device model, OS version, and crash diagnostics) to deliver ads, process subscriptions, and improve app stability:
+                </p>
 
-    <h2>Log Data</h2>
+                <div class="service-card">
+                    <h4>Google Play Services &amp; Google Play Billing</h4>
+                    <p>
+                        Used for app distribution, core Android services, and processing optional <strong>Piano VIP</strong> subscriptions. Payment details are handled exclusively by Google Play; we never access your credit card or banking information.
+                    </p>
+                    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy &rarr;</a></p>
+                </div>
 
-    <p>We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.</p>
+                <div class="service-card">
+                    <h4>Google AdMob &amp; User Messaging Platform (UMP)</h4>
+                    <p>
+                        Used to display advertisements (Banner, Interstitial, App Open, and Native ads) to free users and to manage user consent preferences in compliance with GDPR (EEA/UK) and CCPA/CPRA.
+                    </p>
+                    <p><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">How Google uses information from apps &rarr;</a></p>
+                </div>
 
-    <h2>Security</h2>
+                <div class="service-card">
+                    <h4>Firebase (Analytics, Crashlytics &amp; Remote Config)</h4>
+                    <p>
+                        Used to diagnose crashes, monitor overall app performance, and dynamically configure app features without requiring app updates.
+                    </p>
+                    <p><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security &rarr;</a></p>
+                </div>
+            </section>
 
-    <p>We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.</p>
+            <!-- Section 4 -->
+            <section id="app-permissions">
+                <h2>4. App Permissions</h2>
+                <p>
+                    To provide core piano playing, audio importing, and recording features, the app may request the following permissions only when needed:
+                </p>
 
-    <h2>Links to Other Sites</h2>
+                <div class="perm-box">
+                    <div class="perm-header">
+                        <span class="perm-name">READ_MEDIA_AUDIO / READ_EXTERNAL_STORAGE</span>
+                        <span class="perm-tag">Optional</span>
+                    </div>
+                    <p class="perm-desc">
+                        Allows you to browse and import your local MP3 or MIDI audio files into the app to play along on the piano keyboard.
+                    </p>
+                    <p class="perm-guarantee">
+                        <strong>Privacy Guarantee:</strong> Audio files are read locally on your device only and are never uploaded externally.
+                    </p>
+                </div>
 
-    <p>This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.</p>
+                <div class="perm-box">
+                    <div class="perm-header">
+                        <span class="perm-name">RECORD_AUDIO</span>
+                        <span class="perm-tag">Optional</span>
+                    </div>
+                    <p class="perm-desc">
+                        Used only if you activate audio recording features within the app.
+                    </p>
+                    <p class="perm-guarantee">
+                        <strong>Privacy Guarantee:</strong> Recorded audio stays strictly on your device until you choose to play or share it.
+                    </p>
+                </div>
 
-    <h2>Children’s Privacy</h2>
+                <div class="perm-box">
+                    <div class="perm-header">
+                        <span class="perm-name">INTERNET / ACCESS_NETWORK_STATE / AD_ID / BILLING</span>
+                        <span class="perm-tag">Standard</span>
+                    </div>
+                    <p class="perm-desc">
+                        Required for loading advertisements, verifying Google Play VIP subscriptions, fetching Remote Config settings, and sending anonymous crash logs.
+                    </p>
+                </div>
+            </section>
 
-    <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do the necessary actions.</p>
+            <!-- Section 5 -->
+            <section id="log-data-security">
+                <h2>5. Log Data &amp; Security</h2>
+                <p>
+                    Whenever you use our Service, in case of an error in the app, we may collect data and information (through third-party products such as Firebase Crashlytics) called Log Data. This Log Data may include information such as your device Internet Protocol ("IP") address, device name, operating system version, app configuration, time and date of use, and crash stack traces.
+                </p>
+                <p>
+                    We value your trust in providing us your information and strive to use commercially acceptable means of protecting it. All network communication conducted by integrated SDKs uses standard Transport Layer Security (TLS/HTTPS) encryption. However, remember that no method of transmission over the internet or electronic storage is 100% secure and reliable.
+                </p>
+            </section>
 
-    <h2>Changes to This Privacy Policy</h2>
+            <!-- Section 6 -->
+            <section id="childrens-privacy">
+                <h2>6. Children's Privacy</h2>
+                <p>
+                    These Services do not address anyone under the age of 13 (or under 16 in certain European jurisdictions). We do not knowingly collect personally identifiable information from children under 13 years of age.
+                </p>
+                <p>
+                    If you are a parent or guardian and you are aware that your child has provided us or third-party SDKs with personal information, please contact us at <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a> so that we can take the necessary actions.
+                </p>
+            </section>
 
-    <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+            <!-- Section 7 -->
+            <section id="your-privacy-rights">
+                <h2>7. Your Privacy Rights</h2>
+                <p>
+                    Depending on your country or state of residence (such as under GDPR / UK GDPR or CCPA / CPRA), you have the right to transparency and the right to opt out of personalized advertising.
+                </p>
+                <p>You can reset or delete your Android Advertising ID at any time through your device settings:</p>
+                <ol class="steps-list">
+                    <li>Open your Android device's <strong>Settings</strong> app.</li>
+                    <li>Select <strong>Google</strong> (or <strong>Privacy &amp; Security &gt; Ads</strong> on newer Android versions).</li>
+                    <li>Tap on <strong>Ads</strong>.</li>
+                    <li>Select <strong>Delete advertising ID</strong> or <strong>Reset advertising ID</strong>.</li>
+                </ol>
+            </section>
 
-    <p>This policy is effective as of <strong>2026-07-28</strong>.</p>
+            <!-- Section 8 -->
+            <section id="changes-to-policy">
+                <h2>8. Changes to This Policy</h2>
+                <p>
+                    We may update our Privacy Policy from time to time to reflect changes in application features, SDK updates, or legal requirements. We will notify you of any changes by posting the new Privacy Policy on this page with an updated Effective Date.
+                </p>
+            </section>
 
-    <h2>Contact Us</h2>
+            <!-- Section 9 -->
+            <section id="contact-us">
+                <h2>9. Contact Us</h2>
+                <p>
+                    If you have any questions or suggestions about this Privacy Policy, please do not hesitate to contact us:
+                </p>
+                <div class="notice-card">
+                    <p><strong>App:</strong> Learn Piano: Real Keyboard 88</p>
+                    <p><strong>Package:</strong> <code>com.hungtk.pinano</code></p>
+                    <p><strong>Platform:</strong> Android (Google Play)</p>
+                    <p><strong>Developer:</strong> Obito Studio</p>
+                    <p><strong>Contact Email:</strong> <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a></p>
+                </div>
+            </section>
+        </main>
 
-    <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at <strong>hungtk.forwork@gmail.com</strong>.</p>
+        <!-- Footer -->
+        <footer>
+            <p><strong>Learn Piano: Real Keyboard 88</strong> &bull; Android Music Application</p>
+            <p>Developer: Obito Studio &bull; Contact: <a href="mailto:hungtk.forwork@gmail.com">hungtk.forwork@gmail.com</a></p>
+            <p>Effective Date: December 7, 2026 &bull; Published via GitHub Pages</p>
+        </footer>
+
+    </div>
+
 </body>
 </html>
